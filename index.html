@@ -85,6 +85,7 @@
   .edu{margin-top:28px;padding-top:14px;border-top:1px solid var(--line);max-width:760px;font-size:var(--fs-caption);color:var(--muted);line-height:1.7}
   .edu-k{font-weight:700;letter-spacing:.16em;margin-right:16px;color:var(--muted)}
   .edu-v{font-weight:400}
+  .edu-tag{display:inline-block;margin-left:14px;padding:0 7px;border:1px solid var(--line);color:var(--muted);font-size:var(--fs-caption);line-height:1.6;vertical-align:baseline}
 
   /* 做成的事：纵向三段式，不挤字 */
   .case{padding:36px 0;border-top:2px solid var(--ink)}
@@ -169,7 +170,7 @@
   h+='<div class="thread"><div class="thread-t">'+esc(a.thread_title)+'</div>'
     +a.thread.map(function(x,i){return '<div class="line"><span class="k"><em>0'+(i+1)+'</em>'+esc(x.title)+'</span><span class="v">'+esc(x.text)+'</span></div>';}).join('')
     +'</div>'
-    +(a.education?'<div class="edu"><span class="edu-k">'+esc(a.education.label)+'</span><span class="edu-v">'+a.education.items.map(esc).join(' · ')+'</span></div>':'')
+    +(a.education?'<div class="edu"><span class="edu-k">'+esc(a.education.label)+'</span><span class="edu-v">'+a.education.items.map(esc).join(' · ')+'</span>'+(a.education.tag?'<span class="edu-tag">'+esc(a.education.tag)+'</span>':'')+'</div>':'')
     +'</div></section>';
 
   h+='<section id="work"><div class="snum en">02</div><div><div class="shead">做成的事<small>当时的问题 → 动了哪一步 → 结果</small></div>';
