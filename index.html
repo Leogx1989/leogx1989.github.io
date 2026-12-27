@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leo（Huang Guoxin）｜从 IBM 成本表，走到全球售后仓</title>
+<meta name="description" content="黄国鑫（Leo，Huang Guoxin）个人主页：从 IBM 成本表走到全球售后仓，长期从事售后备件供应链、库存周转与商返翻新经营。">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"黄国鑫","alternateName":["Leo","Huang Guoxin"],"description":"从 IBM 成本表走到全球售后仓，长期从事售后备件供应链、库存周转与商返翻新经营。","knowsAbout":["售后备件供应链","库存周转","备件经营","商返翻新","成本分析"]}
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<style>
+  :root{
+    --red:#ED1C24; --ink:#0A0A0A; --muted:#6F6C68; --line:#DCDAD7; --white:#FFFFFF;
+    --font-cn:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",Arial,sans-serif;
+    --font-en:Arial,"Helvetica Neue",sans-serif;
+    --font-quote:"Songti SC","STSong","SimSun",serif;
+    /* 统一字号刻度：同层级唯一字号 */
+    --fs-display:clamp(44px,8vw,100px);
+    --fs-num:clamp(52px,6vw,76px);
+    --fs-h2:clamp(26px,3vw,36px);
+    --fs-stat:clamp(28px,3.6vw,44px);
+    --fs-quote:clamp(21px,2.4vw,29px);
+    --fs-h3:21px;
+    --fs-lead:17px;
+    --fs-body:15px;
+    --fs-small:13px;
+    --fs-caption:11px;
+    --lh-body:1.9;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--white);color:var(--ink);font-family:var(--font-cn);font-size:var(--fs-body);line-height:var(--lh-body);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .en{font-family:var(--font-en)}
+  .rail{position:fixed;left:0;top:0;bottom:0;width:6px;background:var(--red);z-index:30}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 44px 0 56px}
+
+  /* 顶栏 */
+  header{display:flex;justify-content:space-between;align-items:center;padding:24px 0;border-bottom:1px solid var(--ink);font-size:var(--fs-caption);letter-spacing:.12em;position:sticky;top:0;background:var(--white);z-index:20;flex-wrap:wrap;gap:14px}
+  nav{margin-left:auto;display:flex;gap:28px}
+  nav a{color:var(--muted);text-decoration:none;font-size:var(--fs-small)}
+  nav a:hover{color:var(--red)}
+
+  /* 首屏 */
+  .hero{padding:92px 0 76px;border-bottom:2px solid var(--ink)}
+  .kicker{font-size:var(--fs-caption);letter-spacing:.24em;color:var(--red);font-weight:700;margin-bottom:28px}
+  h1{font-size:var(--fs-display);line-height:1.06;font-weight:900;letter-spacing:-.045em;max-width:13em}
+  h1 .r{color:var(--red)}
+  .hero h1 + .lead{margin-top:36px}
+  .lead{font-size:var(--fs-lead);line-height:1.85;max-width:660px;margin-top:24px;color:#33302D}
+  .bar{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);margin-top:64px}
+  .bar .c{padding:24px 28px 0 0;border-right:1px solid var(--line)}
+  .bar .c+.c{padding-left:28px}
+  .bar .c:last-child{border-right:none}
+  .bar .v{font-size:var(--fs-stat);font-weight:900;letter-spacing:-.04em;line-height:1.15}
+  .bar .v em{font-style:normal;color:var(--red)}
+  .bar .u{font-size:var(--fs-small);color:var(--muted);margin-top:10px;line-height:1.6}
+
+  /* 章节骨架 */
+  section{padding:96px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:160px 1fr;gap:40px}
+  .snum{font-size:var(--fs-num);font-weight:900;line-height:1;letter-spacing:-.05em;color:var(--red)}
+  .shead{font-size:var(--fs-h2);font-weight:900;letter-spacing:-.025em;margin-bottom:12px;line-height:1.3}
+  .shead small{display:block;font-size:var(--fs-caption);letter-spacing:.18em;color:var(--muted);font-weight:700;margin-top:10px}
+
+  /* 关于：分栏叙事 + 独立命题 + 表格化履历 */
+  .story{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;margin-top:32px}
+  .story p{margin-top:0;margin-bottom:22px;max-width:560px}
+  .story p:last-child{margin-bottom:0}
+  strong{font-weight:800}
+  .quote{font-size:var(--fs-quote);font-weight:700;letter-spacing:-.02em;line-height:1.55;padding-left:22px;border-left:4px solid var(--red);font-family:var(--font-quote);max-width:520px}
+  .thesis{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);max-width:760px}
+  .thesis p{font-size:var(--fs-body);font-weight:400;line-height:var(--lh-body);color:var(--ink)}
+  .thesis p+p{margin-top:14px}
+  .tl{margin-top:48px;border-top:1px solid var(--ink)}
+  .tl .row{display:grid;grid-template-columns:132px 180px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);align-items:baseline}
+  .tl .yr{font-size:var(--fs-small);font-weight:800;letter-spacing:.02em}
+  .tl .org{font-size:var(--fs-body);font-weight:800}
+  .tl .d{font-size:var(--fs-small);color:var(--muted);line-height:1.7}
+  .thread{margin-top:48px;border-top:2px solid var(--ink)}
+  .thread-t{font-size:var(--fs-caption);letter-spacing:.18em;color:var(--red);font-weight:800;margin:18px 0 4px}
+  .thread .line{display:grid;grid-template-columns:180px 1fr;gap:20px;padding:15px 0;border-bottom:1px solid var(--line);align-items:baseline}
+  .thread .k{font-size:var(--fs-small);font-weight:800;letter-spacing:.02em}
+  .thread .k em{font-style:normal;color:var(--red);font-family:var(--font-en);font-size:var(--fs-caption);margin-right:10px;letter-spacing:.1em}
+  .thread .v{font-size:var(--fs-body);line-height:var(--lh-body);max-width:760px}
+  .edu{margin-top:28px;padding-top:14px;border-top:1px solid var(--line);max-width:760px;font-size:var(--fs-caption);color:var(--muted);line-height:1.7}
+  .edu-k{font-weight:700;letter-spacing:.16em;margin-right:16px;color:var(--muted)}
+  .edu-v{font-weight:400}
+
+  /* 做成的事：纵向三段式，不挤字 */
+  .case{padding:36px 0;border-top:2px solid var(--ink)}
+  .case:first-of-type{border-top:none;padding-top:20px}
+  .case .top{display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap}
+  .case .tag{font-size:var(--fs-caption);letter-spacing:.18em;color:var(--red);font-weight:800}
+  .case .stat{font-size:var(--fs-stat);font-weight:900;letter-spacing:-.04em;line-height:1.15}
+  .case h3{font-size:var(--fs-h3);font-weight:800;margin:14px 0 22px;line-height:1.4}
+  .steps{border-top:1px solid var(--line)}
+  .steps .line{display:grid;grid-template-columns:72px 1fr;gap:20px;padding:13px 0;border-bottom:1px solid var(--line);font-size:var(--fs-body);line-height:var(--lh-body)}
+  .steps .k{font-size:var(--fs-caption);letter-spacing:.16em;color:var(--red);font-weight:800;padding-top:4px}
+  .steps .v{max-width:760px}
+  .facts{margin-top:16px;font-size:var(--fs-small);color:var(--muted);letter-spacing:.03em}
+  .facts span+span::before{content:"   ·   ";color:var(--red)}
+
+  /* 方法 */
+  .pr{border-top:1px solid var(--ink);padding:18px 0;display:grid;grid-template-columns:56px 210px 1fr;gap:20px;align-items:baseline}
+  .pr .n{font-size:var(--fs-caption);font-weight:900;color:var(--red);letter-spacing:.12em}
+  .pr h3{font-size:var(--fs-body);font-weight:800}
+  .pr p{font-size:var(--fs-body);color:#33302D;margin:0;max-width:680px}
+  .analogy{margin-top:32px;padding:22px 0;border-top:4px solid var(--ink);max-width:760px}
+  .analogy b{color:var(--red);font-size:var(--fs-caption);letter-spacing:.14em;display:block;margin-bottom:8px}
+  .analogy p{font-size:var(--fs-body);line-height:var(--lh-body)}
+
+  /* 联系 */
+  .caps{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:0 32px;margin-top:4px}
+  .caps li{padding:13px 0;border-bottom:1px solid var(--line);font-size:var(--fs-body);font-weight:700}
+  .caps li::before{content:"■ ";color:var(--red);font-size:var(--fs-caption);vertical-align:middle}
+  .now{margin-top:28px;font-size:var(--fs-body);max-width:760px}
+  .boxtext{margin-top:48px;font-size:var(--fs-small);color:var(--muted);max-width:760px}
+  .mail-row{display:flex;align-items:baseline;gap:14px;margin-top:16px;flex-wrap:wrap}
+  .mail-label{font-size:var(--fs-small);font-weight:400;color:var(--muted)}
+  .mail{font-size:var(--fs-small);font-weight:400;letter-spacing:.02em;color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:2px}
+  .mail:hover{border-bottom-color:var(--ink)}
+
+  @media(max-width:900px){
+    section{grid-template-columns:1fr;gap:16px;padding:72px 0}
+    .story{grid-template-columns:1fr;gap:32px}
+    .tl .row{grid-template-columns:116px 1fr;gap:6px 16px}
+    .tl .d{grid-column:1/-1}
+    .thread .line{grid-template-columns:1fr;gap:4px}
+    .pr{grid-template-columns:44px 1fr;gap:6px 16px}
+    .pr p{grid-column:1/-1}
+    .caps{grid-template-columns:1fr}
+  }
+  @media(max-width:640px){
+    .wrap{padding:0 20px 0 32px}
+    .hero{padding:64px 0 56px}
+    .bar{grid-template-columns:1fr;gap:16px}
+    .bar .c+.c{padding-left:0;border-left:none;border-top:1px solid var(--line)}
+    .bar .c{border-right:none;padding-right:0}
+    .steps .line{grid-template-columns:1fr;gap:4px}
+    .steps .k{padding-top:0}
+  }
+</style>
+  <link rel="canonical" href="https://leogx1989.github.io/">
+</head>
+<body>
+<div class="rail"></div>
+<div class="wrap" id="app"></div>
+<script src="site-data.js"></script>
+<script>
+(function(){
+  var d=window.SITE_DATA,p=d.profile,a=d.about,m=d.method,c=d.contact;
+  var esc=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');};
+  var mark=function(text,em,cls){
+    var t=esc(text), e=esc(em);
+    return t.indexOf(e)<0 ? t : t.replace(e,'<span class="'+cls+'">'+e+'</span>');
+  };
+  var h='';
+  h+='<header><nav><a href="#about">关于</a><a href="#work">做成的事</a><a href="#method">方法</a><a href="#contact">联系</a></nav></header>';
+  h+='<div class="hero"><div class="kicker en">'+esc(p.kicker)+'</div><h1>'+esc(p.headline[0])+'<br>'+mark(p.headline[1],p.headline_accent,'r')+'</h1>';
+  h+=p.subhead?'<div class="sub">'+esc(p.subhead)+'</div>':'';
+  h+='<p class="lead">'+esc(p.lead)+'</p>';
+  h+='<div class="bar">'+p.metrics.map(function(x){return '<div class="c"><div class="v'+(/[0-9]/.test(x.value)?' en':'')+'">'+(x.emphasis?mark(x.value,x.emphasis,'r'):esc(x.value))+(x.unit?' <small style="font-size:14px">'+esc(x.unit)+'</small>':'')+'</div>'+(x.caption?'<div class="u">'+esc(x.caption)+'</div>':'')+'</div>';}).join('')+'</div></div>';
+
+  h+='<section id="about"><div class="snum en">01</div><div><div class="shead">'+esc(a.title)+'<small>'+esc(a.note)+'</small></div>';
+  h+='<div class="story"><div>'+a.paragraphs.map(function(t){return '<p>'+esc(t).replace(esc(a.strong_phrase),'<strong>'+esc(a.strong_phrase)+'</strong>')+'</p>';}).join('')+'</div>';
+  h+='<div><div class="quote">「'+esc(a.quote)+'」</div></div></div>';
+  h+='<div class="thesis">'+a.closing.map(function(t){return '<p>'+esc(t)+'</p>';}).join('')+'</div>';
+  h+='<div class="tl">'+a.timeline.map(function(t){return '<div class="row"><span class="yr en">'+esc(t.period)+'</span><span class="org">'+esc(t.org)+'</span><span class="d">'+esc(t.desc)+'</span></div>';}).join('')+'</div>';
+  h+='<div class="thread"><div class="thread-t">'+esc(a.thread_title)+'</div>'
+    +a.thread.map(function(x,i){return '<div class="line"><span class="k"><em>0'+(i+1)+'</em>'+esc(x.title)+'</span><span class="v">'+esc(x.text)+'</span></div>';}).join('')
+    +'</div>'
+    +(a.education?'<div class="edu"><span class="edu-k">'+esc(a.education.label)+'</span><span class="edu-v">'+a.education.items.map(esc).join(' · ')+'</span></div>':'')
+    +'</div></section>';
+
+  h+='<section id="work"><div class="snum en">02</div><div><div class="shead">做成的事<small>当时的问题 → 动了哪一步 → 结果</small></div>';
+  h+=d.cases.map(function(x){return '<div class="case"><div class="top"><span class="tag en">'+esc(x.id)+' · '+esc(x.tag)+'</span><span class="stat en">'+esc(x.stat)+'</span></div>'
+    +'<h3>'+esc(x.title)+'</h3><div class="steps">'
+    +'<div class="line"><span class="k">当时</span><span class="v">'+esc(x.context)+'</span></div>'
+    +'<div class="line"><span class="k">动作</span><span class="v">'+esc(x.action)+'</span></div>'
+    +'<div class="line"><span class="k">结果</span><span class="v">'+esc(x.result)+'</span></div></div>'
+    +'<div class="facts">'+x.facts.map(esc).join('')+'</div></div>';}).join('')+'</div></section>';
+
+  h+='<section id="method"><div class="snum en">03</div><div><div class="shead">'+esc(m.title)+'<small>'+esc(m.note)+'</small></div>';
+  h+=m.principles.map(function(x){return '<div class="pr"><span class="n en">'+esc(x.no)+'</span><h3>'+esc(x.title)+'</h3><p>'+esc(x.text)+'</p></div>';}).join('');
+  h+='<div class="analogy"><b>'+esc(m.analogy.title)+'</b><p>'+esc(m.analogy.text)+'</p></div></div></section>';
+
+  h+='<section id="contact"><div class="snum en">04</div><div><div class="shead">'+esc(c.title)+(c.note?'<small>'+esc(c.note)+'</small>':'')+'</div>';
+  h+='<ul class="caps">'+c.capabilities.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul><p class="now">'+esc(c.now_text)+'</p><p class="boxtext">'+esc(c.box_text)+'</p>';
+  h+='<div class="mail-row"><span class="mail-label">'+esc(c.mail_label)+'</span><a class="mail en" href="mailto:'+esc(c.email)+'">'+esc(c.email)+'</a></div></div></section>';
+  document.getElementById('app').innerHTML=h;
+})();
+</script>
+</body>
+</html>
